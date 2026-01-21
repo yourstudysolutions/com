@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Study Solutions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f9f9f9;
+            color: #222;
+        }
+        header {
+            background: #1e5bff;
+            color: #fff;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+            margin: 15px 0 25px;
+        }
+        .btn-primary {
+            background: #084bff;
+            color: #fff;
+            padding: 14px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .section.light { background: #fff; }
+        .section.dark { background: #eef0ff; }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .card {
+            background: #fff;
+            padding: 25px;
+            width: 280px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: #222;
+            color: #aaa;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <h1>Your Study Solutions</h1>
+    <p>Helping students get into UK universities <br>completely free of charge</p>
+    <a href="#contact" class="btn-primary">Contact Us</a>
+</header>
+
+<!-- About -->
+<section class="section light">
+    <h2>About Us</h2>
+    <p>Your Study Solutions is an educational consultancy supporting students who wish to study in the UK.</p>
+    <div class="cards">
+        <div class="card">
+            <h3>500+ Students</h3>
+            <p>Successfully enrolled in UK universities.</p>
+        </div>
+        <div class="card">
+            <h3>Expert Advisors</h3>
+            <p>Professional and experienced education consultants.</p>
+        </div>
+        <div class="card">
+            <h3>End-to-End Support</h3>
+            <p>From course selection to enrolment.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Services -->
+<section class="section dark">
+    <h2>Our Services</h2>
+    <p>We guide students through every step of the application process</p>
+    <div class="cards">
+        <div class="card">
+            <h3>University Selection</h3>
+            <p>Personalised course and university matching.</p>
+        </div>
+        <div class="card">
+            <h3>Application Support</h3>
+            <p>UCAS applications and document preparation.</p>
+        </div>
+        <div class="card">
+            <h3>Ongoing Support</h3>
+            <p>Online assistance before and after enrolment.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="section light" id="contact">
+    <h2>Get in Touch</h2>
+    <p>Start your journey to studying in the UK with Your Study Solutions</p>
+
+    <form style="max-width: 480px; margin: auto;">
+        <input type="text" placeholder="Your Name" style="width:100%; padding:12px; margin:8px 0;">
+        <input type="email" placeholder="Email Address" style="width:100%; padding:12px; margin:8px 0;">
+        <textarea placeholder="Your Message" rows="4" style="width:100%; padding:12px; margin:8px 0;"></textarea>
+        <button type="submit" class="btn-primary" style="width:100%;">Send Message</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    © 2026 Your Study Solutions • United Kingdom • info@yourstudysolutions.co.uk
+</footer>
+
+</body>
+</html>
